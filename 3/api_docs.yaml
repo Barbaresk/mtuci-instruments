@@ -1,0 +1,23 @@
+openapi: 3.0.0
+info:
+  title: Simple Calculator API
+  version: 1.0.0
+
+paths:
+  /add:
+    get:
+      summary: Сложить два числа
+      parameters:
+        - name: a
+          in: query
+          required: true
+          schema:
+            type: number
+        - name: b
+          in: query
+          required: true
+          schema:
+            type: number
+      responses:
+        '200':
+          description: Результат сложения
